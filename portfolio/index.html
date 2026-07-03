@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abednego's Portfolio</title>
+
+  <!-- Fonts: Plus Jakarta Sans · Bricolage Grotesque · Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Bricolage+Grotesque:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <header id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-dot"></span> A.S.
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section id="hero">
+    <!-- decorative blur blobs -->
+    <div class="hero-blob hero-blob--tr"></div>
+    <div class="hero-blob hero-blob--bl"></div>
+
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- Left: text -->
+        <div class="hero-text">
+          <p class="hero-label">
+            <span class="hero-rule"></span>
+            PORTFOLIO.2026
+          </p>
+
+          <h1 class="hero-name">
+            Abednego <br>
+            <span class="hero-name--muted">B. Silalahi</span>
+          </h1>
+
+          <div class="hero-sub">
+            <p>Informatics Graduate <br>Data &amp; Systems Professional.</p>
+            <div class="hero-divider"></div>
+            <p class="hero-location">
+              Yogyakarta, Indonesia<br>
+              <span class="hero-status">Actively Building</span>
+            </p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn--primary">
+              View Work <span class="btn-arrow">→</span>
+            </a>
+            <a href="#contact" class="btn btn--ghost">Contact</a>
+          </div>
+        </div>
+
+        <!-- Right: info card (hidden on mobile) -->
+        <div class="hero-card" aria-hidden="true">
+          <div class="hero-card__sys">
+            <span class="mono-label">SYS.STATUS</span>
+            <span class="status-online"><span class="dot"></span> ONLINE</span>
+          </div>
+          <div class="hero-card__body">
+            <p class="mono-label">CURRENT_FOCUS</p>
+            <ul class="hero-card__list">
+              <li>&gt; Data Analytics</li>
+              <li>&gt; Financial Systems</li>
+              <li>&gt; Digital Innovation</li>
+            </ul>
+          </div>
+          <div class="hero-card__foot">
+            <span class="mono-label">BUILD.STATUS</span>
+            <span class="mono-label accent">ACTIVE</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════ -->
+  <section id="about">
+    <div class="container">
+
+      <div class="section-header">
+        <h2 class="section-title">About</h2>
+        <span class="section-sub">Identity &amp; Educational Foundation</span>
+      </div>
+
+      <div class="about-grid">
+
+        <!-- Left: synopsis + education -->
+        <div class="about-left">
+          <div class="lab-box">
+            <p class="box-label accent">01. Synopsis</p>
+            <p class="box-body">
+              Informatics graduate from Universitas Pembangunan Nasional "Veteran" Yogyakarta,
+              focused on machine learning, data analytics, and software development, with growing
+              interest in financial technology and data-driven banking systems. Alumni of
+              Bangkit Academy (Google, GoTo, Traveloka). Combines technical depth with leadership
+              and community experience.
+            </p>
+          </div>
+
+          <div class="plain-box">
+            <p class="box-label">02. Education</p>
+            <h4 class="edu-name">Universitas Pembangunan Nasional "Veteran" Yogyakarta</h4>
+            <p class="edu-degree">Fresh Graduate Informatics</p>
+            <div class="edu-row">
+              <span class="edu-gpa">GPA: 3.64 / 4.00</span>
+              <span class="edu-date">Aug 2022 – May 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: statement + stats grid -->
+        <div class="about-right">
+          <h3 class="about-statement">
+            Turning data into decisions —
+            <span class="accent italic">building systems</span>
+            that are fast, reliable, and
+            <span class="italic muted">business-ready.</span>
+          </h3>
+
+          <div class="stats-grid">
+            <div class="stat-cell">
+              <span class="stat-label">Data Pipeline</span>
+              <span class="stat-value">Architecture</span>
+            </div>
+            <div class="stat-cell">
+              <span class="stat-label">Deep Learning</span>
+              <span class="stat-value">TensorFlow</span>
+            </div>
+            <div class="stat-cell">
+              <span class="stat-label">Frontend</span>
+              <span class="stat-value">React / Flutter</span>
+            </div>
+            <div class="stat-cell">
+              <span class="stat-label">Analytics</span>
+              <span class="stat-value">Python / SQL</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       EXPERIENCE
+  ═══════════════════════════════════════ -->
+  <section id="experience">
+    <div class="container">
+
+      <div class="section-header">
+        <h2 class="section-title">Experience</h2>
+        <span class="section-sub">Professional &amp; Organizational Timeline</span>
+      </div>
+
+      <div class="exp-list">
+
+        <div class="exp-item">
+          <span class="exp-period">Jan 2025 – Jan 2026</span>
+          <div class="exp-body">
+            <h3 class="exp-role">Secretary</h3>
+            <p class="exp-company">Christian Student Association of UPNVY</p>
+            <p class="exp-desc">Organizational correspondence, meeting documentation, cross-division coordination.</p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <span class="exp-period">Oct 2025 – Jan 2026</span>
+          <div class="exp-body">
+            <h3 class="exp-role">Data Entry</h3>
+            <p class="exp-company">Kedai Kana Kopi Klotokan</p>
+            <p class="exp-desc">Maintained accurate financial records and operational cost tracking; ensured data integrity for daily business reporting.</p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <span class="exp-period">Sep 2024 – Dec 2024</span>
+          <div class="exp-body">
+            <h3 class="exp-role">Machine Learning Cohort</h3>
+            <p class="exp-company">Bangkit Academy</p>
+            <p class="exp-desc">End-to-end ML solutions (preprocessing, training, cloud deployment), leadership &amp; teamwork. Led by Google, Tokopedia, Gojek &amp; Traveloka.</p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <span class="exp-period">Aug 2024 – Nov 2024</span>
+          <div class="exp-body">
+            <h3 class="exp-role">Head of Pub, Doc &amp; Design</h3>
+            <p class="exp-company">Youth Bible Camp 2024</p>
+            <p class="exp-desc">Led visual content creation &amp; documentation, team coordination, branding.</p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <span class="exp-period">Jul 2024</span>
+          <div class="exp-body">
+            <h3 class="exp-role">Intern</h3>
+            <p class="exp-company">KPU Kotabaru Yogyakarta</p>
+            <p class="exp-desc">Managed and verified large-scale voter datasets; performed data auditing to ensure accuracy and compliance; conducted demographic analysis for reporting.</p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <span class="exp-period">Feb 2023 – Jan 2025</span>
+          <div class="exp-body">
+            <h3 class="exp-role">Science Staff</h3>
+            <p class="exp-company">Christian Student Association of UPNVY</p>
+            <p class="exp-desc">Articles, content publishing, video production, social awareness initiatives, community development.</p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <span class="exp-period">Sep 2023 – Dec 2023</span>
+          <div class="exp-body">
+            <h3 class="exp-role">Staff</h3>
+            <p class="exp-company">Google Developer Student Club UPNVY</p>
+            <p class="exp-desc">Event management, workshops &amp; seminars.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       PROJECTS
+  ═══════════════════════════════════════ -->
+  <section id="projects">
+    <div class="container">
+
+      <div class="section-header">
+        <h2 class="section-title">Projects</h2>
+        <span class="section-sub">Engineering &amp; Research Output</span>
+      </div>
+
+      <div class="projects-grid">
+
+        <a href="https://drive.google.com/file/d/1eM11yV7nNvTEluGavH1K5cqLRxc0ArbO/view?usp=sharing" target="_blank" class="project-card">
+          <div class="proj-header">
+            <span class="proj-context">Bangkit Capstone · 2024</span>
+            <span class="proj-arrow">↗</span>
+          </div>
+          <h3 class="proj-title">Outfitly</h3>
+          <span class="proj-role">Machine Learning Engineer</span>
+          <p class="proj-desc">Personalized outfit recommendation mobile app. Built deep learning models with TensorFlow for fashion style analysis, dataset preprocessing, model-to-app integration.</p>
+          <div class="proj-tags">
+            <span class="tag">TensorFlow</span>
+            <span class="tag">Deep Learning</span>
+            <span class="tag">Python</span>
+          </div>
+        </a>
+
+        <a href="https://github.com/Igoo0/Durian-Leaf-Classification-with-EfficientNetV2" target="_blank" class="project-card">
+          <div class="proj-header">
+            <span class="proj-context">Undergraduate Thesis · 2025</span>
+            <span class="proj-arrow">↗</span>
+          </div>
+          <h3 class="proj-title">Klasifikasi Durian Premium</h3>
+          <span class="proj-role">ML Researcher</span>
+          <p class="proj-desc">Image classification of premium durian varieties by leaf image. Compared advanced deep learning architectures vs baseline using EfficientNetV2.</p>
+          <div class="proj-tags">
+            <span class="tag">Image Classification</span>
+            <span class="tag">Research</span>
+            <span class="tag">Neural Networks</span>
+          </div>
+        </a>
+
+        <a href="https://abednego-silalahi.streamlit.app/" target="_blank" class="project-card">
+          <div class="proj-header">
+            <span class="proj-context">Bangkit Project · 2024</span>
+            <span class="proj-arrow">↗</span>
+          </div>
+          <h3 class="proj-title">Bike Sharing Analysis</h3>
+          <span class="proj-role">Data Analyst</span>
+          <p class="proj-desc">Data analytics project extracting insights from bike-sharing datasets. Full EDA with Pandas, NumPy, Seaborn, Matplotlib. Interactive Streamlit dashboard.</p>
+          <div class="proj-tags">
+            <span class="tag">Pandas</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">EDA</span>
+          </div>
+        </a>
+
+        <a href="https://github.com/Igoo0/BookVerse" target="_blank" class="project-card">
+          <div class="proj-header">
+            <span class="proj-context">Self-initiated · 2025</span>
+            <span class="proj-arrow">↗</span>
+          </div>
+          <h3 class="proj-title">BookVerse Application</h3>
+          <span class="proj-role">Mobile Developer</span>
+          <p class="proj-desc">Mobile app to foster reading habits with GPS &amp; accelerometer integration for gamified bookstore discovery.</p>
+          <div class="proj-tags">
+            <span class="tag">Dart</span>
+            <span class="tag">Flutter</span>
+            <span class="tag">Mobile</span>
+          </div>
+        </a>
+
+        <a href="https://sistemkasirpro.netlify.app/" target="_blank" class="project-card">
+          <div class="proj-header">
+            <span class="proj-context">Self-initiated · 2026</span>
+            <span class="proj-arrow">↗</span>
+          </div>
+          <h3 class="proj-title">Sistem Kasir Pro</h3>
+            <span class="proj-role">Frontend Developer</span>
+            <p class="proj-desc">Web-based POS system for F&amp;B with real-time transaction management, inventory control, and offline-first architecture. Demonstrates understanding of financial transaction flows and business data reporting.</p>
+          <div class="proj-tags">
+            <span class="tag">React</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Frontend</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SKILLS / CAPABILITIES
+  ═══════════════════════════════════════ -->
+  <section id="skills">
+    <div class="container">
+
+      <div class="section-header">
+        <h2 class="section-title">Capabilities</h2>
+        <span class="section-sub">Technical &amp; Analytical Toolset</span>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-col">
+          <p class="skill-heading">Languages &amp; Core</p>
+          <ul class="skill-list">
+            <li>Python</li>
+            <li>SQL</li>
+            <li>JavaScript</li>
+            <li>Dart</li>
+            <li>HTML / CSS</li>
+          </ul>
+        </div>
+
+        <div class="skill-col">
+          <p class="skill-heading">Machine Learning &amp; Data</p>
+          <ul class="skill-list">
+            <li>TensorFlow</li>
+            <li>Pandas</li>
+            <li>NumPy</li>
+            <li>Seaborn</li>
+            <li>Matplotlib</li>
+          </ul>
+        </div>
+
+        <div class="skill-col">
+          <p class="skill-heading">Frameworks &amp; Dev</p>
+          <ul class="skill-list">
+            <li>React</li>
+            <li>Flutter</li>
+            <li>Tailwind CSS</li>
+            <li>Streamlit</li>
+          </ul>
+        </div>
+
+        <div class="skill-col">
+          <p class="skill-heading">Soft Skills &amp; Leadership</p>
+          <ul class="skill-list">
+            <li>Problem Solving</li>
+            <li>Collaborative</li>
+            <li>Communication</li>
+            <li>Innovative</li>
+            <li>Adaptive</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="achievement">
+        <div class="ach-icon">✦</div>
+        <div>
+          <p class="ach-label">Achievement</p>
+          <p class="ach-title">BPD DIY Corporate Social Responsibility Awardee</p>
+          <p class="ach-year">2025</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════ -->
+  <section id="contact">
+    <div class="container contact-inner">
+      <p class="contact-eyebrow">
+        <span class="eyebrow-rule"></span>
+        GET IN TOUCH
+        <span class="eyebrow-rule"></span>
+      </p>
+
+      <h2 class="contact-heading">
+        Let's build the next<br>
+        <span class="italic muted">intelligent system.</span>
+      </h2>
+
+      <p class="contact-sub">
+        Currently open to opportunities in Technology,
+        Data Analytics, and Digital Banking Systems.
+      </p>
+
+      <div class="contact-actions">
+        <a href="mailto:abednego9123@gmail.com" class="btn btn--primary">Initiate Email</a>
+        <a href="https://www.linkedin.com/in/AbednegoSilalahi" target="_blank" class="btn btn--outline">View LinkedIn Profile</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer>
+    <span class="footer-copy">© 2026 Abednego Baharaja Silalahi.</span>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/AbednegoSilalahi" target="_blank">LinkedIn</a>
+      <a href="mailto:abednego9123@gmail.com">Email</a>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════
+       SCRIPT: active nav + fade-in on scroll
+  ═══════════════════════════════════════ -->
+  <script>
+    /* ── Active nav on scroll ── */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks  = document.querySelectorAll('.nav-links a');
+
+    function updateActiveNav() {
+      const scrollY = window.scrollY + 100;
+      sections.forEach(section => {
+        const top    = section.offsetTop;
+        const height = section.offsetHeight;
+        const id     = section.getAttribute('id');
+        if (scrollY >= top && scrollY < top + height) {
+          navLinks.forEach(l => l.classList.remove('active'));
+          const match = document.querySelector(`.nav-links a[href="#${id}"]`);
+          if (match) match.classList.add('active');
+        }
+      });
+    }
+    window.addEventListener('scroll', updateActiveNav);
+    updateActiveNav();
+
+    /* ── Fade-in elements on scroll ── */
+    const fadeEls = document.querySelectorAll(
+      '.about-left, .about-right, .exp-item, .project-card, .skill-col, .achievement'
+    );
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    fadeEls.forEach((el, i) => {
+      el.style.transitionDelay = `${(i % 4) * 80}ms`;
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
